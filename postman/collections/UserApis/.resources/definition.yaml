@@ -1,0 +1,19 @@
+$kind: collection
+description: this is my demo description
+variables:
+  baseUrl: /
+scripts:
+  - type: http:afterResponse
+    code: |-
+      pm.test("Response time is less than 800ms", function () {
+          pm.expect(pm.response.responseTime).to.be.below(800);
+      });
+    language: text/javascript
+auth:
+  - id: b46e1d07-335f-4bf2-8fb0-4b851251c9a5
+    type: apikey
+    name: apikey auth
+    credentials:
+      key: X-API-Key
+      value: "{{apiKey}}"
+      in: header

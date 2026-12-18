@@ -1,0 +1,5 @@
+name: Cloud Mock
+values:
+  - key: baseUrl
+    value: https://8b2746d6-6aa8-4a8c-b0cf-3062d125780d.mock.pstmn.io
+color: 60

@@ -1,0 +1,23 @@
+id: 01a287ec-cea2-7450-bc2f-e5b267fd909c
+version: 1
+name: UserApis Mock
+slug: new-mock-53031
+enableSession: true
+protocol: http
+port: 4000
+autoRestartOnChange: true
+logging:
+  level: verbose
+  showBody: true
+associations:
+  - entityType: collection
+    entityId: c953A5cd96AD2BAAfbFbD261
+    relation: source
+    syncEnabled: true
+    meta: null
+    updatedAt: 2026-12-18T06:56:46.000Z
+scenarios:
+  - name: default
+    id: 01a287f0-5ec7-76cf-b3fd-0a9f5adec002
+    path: ./default.js
+    default: true
